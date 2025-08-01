@@ -4,17 +4,17 @@ annotate service.OrderItem with @(
         {
             $Type : 'UI.DataField',
             Value : OrderNumber_OrderNumber,
-            Label : 'OrderNumber_OrderNumber',
+            Label : '{i18n>Ordernumberordernumber}',
         },
         {
             $Type : 'UI.DataField',
             Value : OrderItemNumber,
-            Label : 'OrderItemNumber',
+            Label : '{i18n>Orderitemnumber1}',
         },
         {
             $Type : 'UI.DataField',
             Value : MaterialNumber,
-            Label : 'MaterialNumber',
+            Label : '{i18n>Materialnumber2}',
         },
     ],
     UI.SelectionFields : [
@@ -23,13 +23,13 @@ annotate service.OrderItem with @(
     UI.Facets : [
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'General',
+            Label : '{i18n>General}',
             ID : 'General',
             Target : '@UI.FieldGroup#General',
         },
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'Material',
+            Label : '{i18n>Material}',
             ID : 'Material',
             Target : '@UI.FieldGroup#Material',
         },
@@ -40,30 +40,32 @@ annotate service.OrderItem with @(
             {
                 $Type : 'UI.DataField',
                 Value : OrderNumber_OrderNumber,
+                Label : '{i18n>Ordernumberordernumber}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : OrderItemNumber,
+                Label : '{i18n>Orderitemnumber2}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : Quantity,
-                Label : 'Quantity',
+                Label : '{i18n>Quantity}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : Unit,
-                Label : 'Unit',
+                Label : '{i18n>Unit}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : NetPrice,
-                Label : 'NetPrice',
+                Label : '{i18n>Netprice1}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : Plant,
-                Label : 'Plant',
+                Label : '{i18n>Plant}',
             },
         ],
     },
@@ -73,12 +75,12 @@ annotate service.OrderItem with @(
             {
                 $Type : 'UI.DataField',
                 Value : MaterialNumber,
-                Label : 'MaterialNumber',
+                Label : '{i18n>Materialnumber3}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : MaterialDescription,
-                Label : 'MaterialDescription',
+                Label : '{i18n>Materialdescription2}',
             },
         ],
     },
@@ -89,7 +91,7 @@ annotate service.OrderItem with {
 };
 
 annotate service.OrderItem with {
-    OrderNumber @Common.Label : 'OrderNumber_OrderNumber'
+    OrderNumber @Common.Label : '{i18n>Ordernumberordernumber}'
 };
 
 annotate service.OrderItem with {
@@ -104,7 +106,7 @@ annotate service.OrderItem with {
                     ValueListProperty : 'MaterialNumber',
                 },
             ],
-            Label : 'Material Number',
+            Label : '{i18n>MaterialNumber}',
         },
         Common.ValueListWithFixedValues : true,
 )};
@@ -121,7 +123,7 @@ annotate service.OrderItem with {
                     ValueListProperty : 'Name',
                 },
             ],
-            Label : 'Unit',
+            Label : '{i18n>Unit}',
         },
         Common.ValueListWithFixedValues : true,
 )};
