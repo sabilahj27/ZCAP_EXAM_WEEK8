@@ -4,17 +4,17 @@ annotate service.Material with @(
         {
             $Type : 'UI.DataField',
             Value : MaterialNumber,
-            Label : 'MaterialNumber',
+            Label : '{i18n>Materialnumber}',
         },
         {
             $Type : 'UI.DataField',
             Value : MaterialDescription,
-            Label : 'MaterialDescription',
+            Label : '{i18n>Materialdescription}',
         },
         {
             $Type : 'UI.DataFieldForAction',
             Action : 'MainService.CreateMaterial',
-            Label : 'CreateMaterial',
+            Label : '{i18n>Creatematerial}',
         },
     ],
     UI.SelectionFields : [
@@ -48,7 +48,7 @@ annotate service.Material with @(
     UI.Facets : [
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'General',
+            Label : '{i18n>General}',
             ID : 'General',
             Target : '@UI.FieldGroup#General',
         },
@@ -59,22 +59,23 @@ annotate service.Material with @(
             {
                 $Type : 'UI.DataField',
                 Value : MaterialNumber,
-                Label : 'MaterialNumber',
+                Label : '{i18n>Materialnumber}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : Language,
+                Label : '{i18n>Language}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : MaterialDescription,
-                Label : 'MaterialDescription',
+                Label : '{i18n>Materialdescription}',
             },
         ],
     },
 );
 
 annotate service.Material with {
-    Language @Common.Label : 'Language'
+    Language @Common.Label : '{i18n>Language}'
 };
 

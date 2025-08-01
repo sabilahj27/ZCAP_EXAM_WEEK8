@@ -4,27 +4,27 @@ annotate service.Order with @(
         {
             $Type : 'UI.DataField',
             Value : OrderNumber,
-            Label : 'OrderNumber',
+            Label : '{i18n>Ordernumber}',
         },
         {
             $Type : 'UI.DataField',
             Value : DocumentType,
-            Label : 'DocumentType',
+            Label : '{i18n>Documenttype}',
         },
         {
             $Type : 'UI.DataField',
             Value : CreatedDate,
-            Label : 'CreatedDate',
+            Label : '{i18n>Createddate}',
         },
         {
             $Type : 'UI.DataField',
             Value : Sent,
-            Label : 'Sent',
+            Label : '{i18n>Sent}',
         },
         {
             $Type : 'UI.DataFieldForAction',
             Action : 'MainService.SendToSAPGUI',
-            Label : 'SendToSAPGUI',
+            Label : '{i18n>Sendtosapgui}',
         },
     ],
     UI.SelectionFields : [
@@ -35,13 +35,13 @@ annotate service.Order with @(
     UI.Facets : [
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'General',
+            Label : '{i18n>General}',
             ID : 'General',
             Target : '@UI.FieldGroup#General',
         },
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'Order Items',
+            Label : '{i18n>OrderItems}',
             ID : 'OrderItems',
             Target : 'OrderItem/@UI.LineItem#OrderItems',
         },
@@ -52,40 +52,42 @@ annotate service.Order with @(
             {
                 $Type : 'UI.DataField',
                 Value : OrderNumber,
+                Label : '{i18n>Ordernumber}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : DocumentType,
-                Label : 'DocumentType',
+                Label : '{i18n>Documenttype}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : CompanyCode,
-                Label : 'CompanyCode',
+                Label : '{i18n>Companycode}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : Supplier,
-                Label : 'Supplier',
+                Label : '{i18n>Supplier}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : PurchasingOrganization,
-                Label : 'PurchasingOrganization',
+                Label : '{i18n>Purchasingorganization}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : PurchasingGroup,
-                Label : 'PurchasingGroup',
+                Label : '{i18n>Purchasinggroup}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : CreatedDate,
+                Label : '{i18n>Createddate}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : CreatedBy,
-                Label : 'CreatedBy',
+                Label : '{i18n>Createdby}',
             },
         ],
     },
@@ -97,15 +99,15 @@ annotate service.Order with @(
 );
 
 annotate service.Order with {
-    OrderNumber @Common.Label : 'OrderNumber'
+    OrderNumber @Common.Label : '{i18n>Ordernumber}'
 };
 
 annotate service.Order with {
-    CreatedDate @Common.Label : 'CreatedDate'
+    CreatedDate @Common.Label : '{i18n>Createddate}'
 };
 
 annotate service.Order with {
-    Sent @Common.Label : 'Sent'
+    Sent @Common.Label : '{i18n>Sent}'
 };
 
 annotate service.OrderItem with @(
@@ -113,37 +115,37 @@ annotate service.OrderItem with @(
         {
             $Type : 'UI.DataField',
             Value : OrderItemNumber,
-            Label : 'OrderItemNumber',
+            Label : '{i18n>Orderitemnumber}',
         },
         {
             $Type : 'UI.DataField',
             Value : MaterialNumber,
-            Label : 'MaterialNumber',
+            Label : '{i18n>Materialnumber1}',
         },
         {
             $Type : 'UI.DataField',
             Value : MaterialDescription,
-            Label : 'MaterialDescription',
+            Label : '{i18n>Materialdescription1}',
         },
         {
             $Type : 'UI.DataField',
             Value : Quantity,
-            Label : 'Quantity',
+            Label : '{i18n>Quantity}',
         },
         {
             $Type : 'UI.DataField',
             Value : Unit,
-            Label : 'Unit',
+            Label : '{i18n>Unit}',
         },
         {
             $Type : 'UI.DataField',
             Value : NetPrice,
-            Label : 'NetPrice',
+            Label : '{i18n>Netprice}',
         },
         {
             $Type : 'UI.DataField',
             Value : Plant,
-            Label : 'Plant',
+            Label : '{i18n>Plant}',
         },
     ]
 );
@@ -160,7 +162,7 @@ annotate service.Order with {
                     ValueListProperty : 'Supplier',
                 },
             ],
-            Label : 'Supplier',
+            Label : '{i18n>Supplier}',
         },
         Common.ValueListWithFixedValues : true,
 )};

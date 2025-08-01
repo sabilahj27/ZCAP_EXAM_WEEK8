@@ -4,22 +4,22 @@ annotate service.Vendor with @(
         {
             $Type : 'UI.DataField',
             Value : Supplier,
-            Label : 'Supplier',
+            Label : '{i18n>Supplier}',
         },
         {
             $Type : 'UI.DataField',
             Value : SupplierDescription,
-            Label : 'SupplierDescription',
+            Label : '{i18n>Supplierdescription}',
         },
         {
             $Type : 'UI.DataField',
             Value : CountryRegion,
-            Label : 'CountryRegion',
+            Label : '{i18n>Countryregion}',
         },
         {
             $Type : 'UI.DataFieldForAction',
             Action : 'MainService.CreateVendor',
-            Label : 'CreateVendor',
+            Label : '{i18n>Createvendor}',
         },
     ],
     UI.SelectionFields : [
@@ -53,7 +53,7 @@ annotate service.Vendor with @(
     UI.Facets : [
         {
             $Type : 'UI.ReferenceFacet',
-            Label : 'General',
+            Label : '{i18n>General}',
             ID : 'General',
             Target : '@UI.FieldGroup#General',
         },
@@ -64,22 +64,23 @@ annotate service.Vendor with @(
             {
                 $Type : 'UI.DataField',
                 Value : Supplier,
-                Label : 'Supplier',
+                Label : '{i18n>Supplier}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : SupplierDescription,
-                Label : 'SupplierDescription',
+                Label : '{i18n>Supplierdescription}',
             },
             {
                 $Type : 'UI.DataField',
                 Value : CountryRegion,
+                Label : '{i18n>Countryregion}',
             },
         ],
     },
 );
 
 annotate service.Vendor with {
-    CountryRegion @Common.Label : 'CountryRegion'
+    CountryRegion @Common.Label : '{i18n>Countryregion}'
 };
 
